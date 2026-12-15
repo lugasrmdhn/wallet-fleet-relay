@@ -1,0 +1,5 @@
+name: wallet_fleet_relay
+title: Wallet Fleet Relay
+description: Run a travelling gas pot through a fleet of wallets — chained free mints (one claim per wallet) and relay consolidation of NFTs into the main wallet, with base-fee gas pricing, fee-cap pending transfers for dust balances, and receipt + ownership verification at every step.
+category: Finance
+include_in_prompt: false
